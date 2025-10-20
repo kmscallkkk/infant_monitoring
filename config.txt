@@ -1,0 +1,17 @@
+server_ip=172.30.1.54
+server_port=8081
+cry_detection_port=8080
+temp_min=22.0
+temp_max=24.0
+humidity_min=50.0
+humidity_max=60.0
+body_temp_min=36.5
+body_temp_max=38.0
+heart_rate_sleep_min=60
+heart_rate_normal_min=100
+heart_rate_normal_max=160
+pressure_threshold=900
+distance_threshold=20.0
+white_noise_path=/home/veda/white_noise.mp3
+model_path=baby_cry_model.keras
+audio_card=2
